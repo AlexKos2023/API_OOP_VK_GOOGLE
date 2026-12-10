@@ -1,2 +1,7 @@
 token.json
 credentials.json
+Credentials.json
+.env
+.venv/
+__pycache__/
+.pytest_cache/
